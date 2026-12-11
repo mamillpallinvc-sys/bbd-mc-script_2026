@@ -1,19 +1,19 @@
-,,,,,,,,,,,,,,,,,,,
-,,320,,,,,131,,,,2425000,5850000,,,,,,,
-Start Time,End Time,Duration,Sec Time,Award Type,Asset,Agenda,No of Awards,Presenter,Winners,Remarks,EGV Cost ,PRPO,Remarks,,,,,,
-2:00 PM,3:00 PM,60,,-,,Registration Starts,,,,,,,,,,,,,
-3:00 PM,3:30 PM,30,,-,,HiTea,,,,,,,,,,,,,
-3:30 PM,3:35 PM,5,,-,,Ice Breaker,,Zuhair Abbas,,,,,,,,,,,
-3:35 PM,3:45 PM,10,,-,,Filler Act 1 - VR - Inaugration,,,,,,,,,,,,,
-3:45 PM,4:00 PM,15,,-,,Leaders Talk,,"Renuka, Chetan, Sandeep, Sangeeth, Bapuji",,,,,,,,,,,
-4:00 PM,4:35 PM,35,,44,,Awards Part 1,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,320,,,,,131,,,,2425000,5850000,,,,
+Start Time,End Time,Duration,Sec Time,Award Type,Asset,Agenda,No of Awards,Presenter,Winners,Remarks,EGV Cost ,PRPO,Remarks,,Citation,Alternate Presenter
+2:00 PM,3:00 PM,60,,-,,Registration Starts,,,,,,,,,,
+3:00 PM,3:30 PM,30,,-,,HiTea,,,,,,,,,,
+3:30 PM,3:35 PM,5,,-,,Ice Breaker,,Zuhair Abbas,,,,,,,,
+3:35 PM,3:45 PM,10,,-,,Filler Act 1 - VR - Inaugration,,,,,,,,,,
+3:45 PM,4:00 PM,15,,-,,Leaders Talk,,"Renuka, Chetan, Sandeep, Sangeeth, Bapuji",,,,,,,,
+4:00 PM,4:35 PM,35,,44,,Awards Part 1,,,,,,,,,,
 ,,,3,Team,DS,Gliders,7,Chetan / Sandeep/Sangeet,"1. Khar, Mumbai
 2. Koramangala 6th Block, Bengaluru
 3. Digdoh Hills, Mumbai
 4. Bhosari, Pune
 5. Ramdayalu Nagar, Patna
 6. Old Panvel, Mumbai
-7. Nawada, Delhi","OPD 0-599 ; Metrics - Serviceability, Supply Surge, P90, Utilisation ; Scoring - Inventory, Fill rate, Customer Complaints, Attainment, Rain Orders",0,95000,,,,,,,
+7. Nawada, Delhi","OPD 0-599 ; Metrics - Serviceability, Supply Surge, P90, Utilisation ; Scoring - Inventory, Fill rate, Customer Complaints, Attainment, Rain Orders",0,95000,,,"Recognizes top-performing DS teams in the OPD 0–599, evaluated on Serviceability, Supply Surge, P90, and Utilisation, and scored across Inventory, Fill Rate, Customer Complaints, Attainment, and Rain Orders.",-
 ,,,3,Team,DS,Propellers,10,Chetan / Sandeep/Sangeet,"1. Amanora, Pune
 2. Chinchwad, Pune
 3. Sangam Nagar, Jaipur
@@ -23,7 +23,7 @@ Start Time,End Time,Duration,Sec Time,Award Type,Asset,Agenda,No of Awards,Prese
 7. Pachpedi Naka, Patna
 8. Talegaon, Pune
 9. Puthiyara, Chennai + Kerala
-10. Mandoli Extension, Delhi","OPD 600-1199 ; Metrics - Serviceability, Supply Surge, P90, Utilisation ; Scoring - Inventory, Fill rate, Customer Complaints, Attainment, Rain Orders",0,238000,,,,,,,
+10. Mandoli Extension, Delhi","OPD 600-1199 ; Metrics - Serviceability, Supply Surge, P90, Utilisation ; Scoring - Inventory, Fill rate, Customer Complaints, Attainment, Rain Orders",0,238000,,,"Recognizes top-performing DS teams in the OPD 600–1,199 across all the store metrics.",-
 ,,,3,Team,DS,Jets,9,Chetan / Sandeep/Sangeet,"1. Kharghar, Mumbai
 2. Katargram, Ahmedabad
 3. Harsool, Mumbai
@@ -32,62 +32,62 @@ Start Time,End Time,Duration,Sec Time,Award Type,Asset,Agenda,No of Awards,Prese
 6. Ranipur, Patna
 7. Kumar Nagar, Chennai + Kerala
 8. Yosufguda, Hyderabad
-9. Vishwakarma Park, Laxmi Nagar, Delhi","OPD 1200-1799 ; Metrics - Serviceability, Supply Surge, P90, Utilisation ; Scoring - Inventory, Fill rate, Customer Complaints, Attainment, Rain Orders",0,316000,,,,,,,
+9. Vishwakarma Park, Laxmi Nagar, Delhi","OPD 1200-1799 ; Metrics - Serviceability, Supply Surge, P90, Utilisation ; Scoring - Inventory, Fill rate, Customer Complaints, Attainment, Rain Orders",0,316000,,,"Recognizes top-performing DS teams in the OPD 1,200–1,799 across all the store metrics.",-
 ,,,3,Team,DS,Rockets,5,Chetan / Sandeep/Sangeet,"1. Manicktala, Kolkata
 2. Swaroop Nagar, Lucknow
 3. Azad Nagar, Bengaluru
 4. SLM Fort Main Road, Chennai + Kerala
-5. Punawale, Pune","OPD 1800-2399 ; Metrics - Serviceability, Supply Surge, P90, Utilisation ; Scoring - Inventory, Fill rate, Customer Complaints, Attainment, Rain Orders",0,340000,,,,,,,
+5. Punawale, Pune","OPD 1800-2399 ; Metrics - Serviceability, Supply Surge, P90, Utilisation ; Scoring - Inventory, Fill rate, Customer Complaints, Attainment, Rain Orders",0,340000,,,"Recognizes top-performing DS teams in the OPD 1,800–2,399 across all the store metrics.",-
 ,,,3,Team,DS,Starships,5,Chetan / Sandeep/Sangeet,"1. Hoodi, Bengaluru
 2. Takrohi, Lucknow
 3. Hinjewadi Phase 01, Pune
 4. Nagavara HRB Layout, Bengaluru
-5. Ranikuthi, Kolkata","OPD 2400+ ; Metrics - Serviceability, Supply Surge, P90, Utilisation ; Scoring - Inventory, Fill rate, Customer Complaints, Attainment, Rain Orders",0,511000,,,,,,,
-,,,3,Team,SH,D&I - Radiance ,1,Sangeet / Pradeep Rayaguru,Guwahati SH,1 National Award for the most Inclusive site | Team of 5 ,30000,0,,,,,,,
-,,,3,Team,SH,BBD Maximizer,1,Sangeet / Pradeep Rayaguru,1. Cost -Ravinder Beniwal & Team,High performers with maximum impact on BBD delivery.,20000,0,"Ravinder, Shivansh, Ambika, Shubham, Deepak Singh, Prashant Sumaya , Rishika, Manikandan, Venkat, Aryan, Meghana Yadav, Rashmi",,Ravinder Beniwal & Team,,,,
-,,,3,Team,SH,BBD Maximizer,1,Sangeet / Pradeep Rayaguru,"2. Infra & Cold - Rashmi Saxena , Anil Ala & Team",High performers with maximum impact on BBD delivery.,20000,0,"Rashmi, Anil Ala, Prabhat, Rekha Munigiri, Siddhant Agrawal, Umesh Kumar B, Sandeep Kumar, Tanmay Lohumi, K S Sriram, Bhavya G, Vidya Sagar Pasupuleti, Swetha Kiran, Mahesh DP, Sumit Kumar",,"Rashmi Saxena , Anil Ala & Team",,,,
-,,,3,Team,SH,BBD Maximizer,1,Sangeet / Pradeep Rayaguru,3. Reliability + MNow - Harsh Ranjan Gupta & Team,High performers with maximum impact on BBD delivery.,20000,0,"Harsh, Inderdeep, Dipak, Ashutosh, Ravi, Venkat, Pavan, Piyush, Fidhyan, Deepak, Ratna, Akash, Devesh, Neelaveni, Abhishek, Nayonika, Aditi ",,Harsh Ranjan Gupta & Team,,,,
-,,,3,Team,SH,BBD Maximizer,1,Sangeet / Pradeep Rayaguru,4. Losses - Soumyadeep Dhar & Team,High performers with maximum impact on BBD delivery.,20000,0,"Soumyadeep, Madhukar S, Moturi Hrishithi, Praveen Kumar S, Atharva Balasaheb Kamble, Ritika Agrwal, Akshat Vijay, Sayan Rabindranath Dasmahapatra, Talabattula Sree Anirudh, Madhukar Udai Shirodkar, Rakesh Mahajan, Sayantan Nag, Ungarala Leela Soujanya Rani, Prabir Mahato, Sankalp Baliarsingh, Anandita Singh",,Soumyadeep Dhar & Team,,,,
-,,,3,Team,SH,Cost Champion - Winners,3,Sangeet / Pradeep Rayaguru,"Category A - Kolkata GSH
-Category B- Sonipat GSH
-Category C- Coimbatore GSH",Best cost management during BBD - End to End,100000,0,,,,,,,
-4:35 PM,4:50 PM,15,,,,Filler Act 2 - Colors of India,,,,,,,,,,,,,
-4:50 PM,5:35 PM,45,,46,,Awards Part 2,,,,,,,,,,,,,
+5. Ranikuthi, Kolkata","OPD 2400+ ; Metrics - Serviceability, Supply Surge, P90, Utilisation ; Scoring - Inventory, Fill rate, Customer Complaints, Attainment, Rain Orders",0,511000,,,"Recognizes top-performing DS teams in the highest-volume  2,400+ OPD across all the store metrics.",-
+,,,3,Team,SH,D&I - Radiance ,1,Sangeet / Pradeep Rayaguru,SH Guwahati,1 National Award for the most Inclusive site | Team of 5 ,30000,0,,,This award recognizes the most inclusive site for driving diversity and inclusion during BBD.,Sangeet / Sourojit
+,,,3,Team,SH,BBD Maximizer,1,Sangeet / Pradeep Rayaguru,1. Cost -Ravinder Beniwal & Team,High performers with maximum impact on BBD delivery.,20000,0,Ravinder Beniwal & Team,Team 1,"Recognizes high-impact SH performers who drove manpower scaleup as well as dehiring planning. Productivity improvements and aiming for cost reduction because ""every paisa matters"".",Sangeet / Sourojit
+,,,3,Team,SH,BBD Maximizer,1,Sangeet / Pradeep Rayaguru,"2. Infra & Cold - Rashmi Saxena , Anil Ala & Team",High performers with maximum impact on BBD delivery.,20000,0,"Rashmi Saxena , Anil Ala & Team",Team 2,"The award recognizes for resolving Kolkata & Delhi CS infra/vehicle challenges during BBD and Durga Puja, running seamless central night-shift operations, cutting overall losses and delivering smooth Go-Lives for new XDs and SHs.",Sangeet / Sourojit
+,,,3,Team,SH,BBD Maximizer,1,Sangeet / Pradeep Rayaguru,3. Reliability + MNow - Harsh Ranjan Gupta & Team,High performers with maximum impact on BBD delivery.,20000,0,Harsh Ranjan Gupta & Team,Team 3,"For crushing BBD -26 end-to-end—processing a 46L peak outbound load at a 97% fill rate with just 0.8% operations breach, while holding inbound truck and putaway pendency to 0.8% with ~8-hr wait times",Sangeet / Sourojit
+,,,3,Team,SH,BBD Maximizer,1,Sangeet / Pradeep Rayaguru,4. Losses - Soumyadeep Dhar & Team,High performers with maximum impact on BBD delivery.,20000,0,Soumyadeep Dhar & Team,Team 4,"Recognizes high-impact SH performers for delivering an exceptional 0.78% overall GMV loss, generating 42 bps in margin savings by cutting IWIT losses to 0.33%, containing Damages at 0.45%, and achieving -0.09% shrinkage through disciplined stock reconciliation",Sangeet / Sourojit
+,,,3,Team,SH,Cost Champion ,3,Sangeet / Pradeep Rayaguru,"Category A - SH Kolkata Diamond
+Category B- SH Sonipat 
+Category C- SH Coimbatore ",Best cost management during BBD - End to End,100000,0,,,The Cost Champion award recognizes 3 top sites in SH for exemplary end-to-end cost management throughout BBD.,Sangeet / Sourojit
+4:35 PM,4:50 PM,15,,,,Filler Act 2 - Colors of India,,,,,,,,,,
+4:50 PM,5:35 PM,45,,46,,Awards Part 2,,,,,,,,,,
 ,,,3,Team,DS,Exemplary Performance in Supply Chain Efficiency,3,Kalpeesh / Ankit,"Darkstore Live Monitoring & Projects - Shwetha Kajagar & Team
 Losses & Store Hygeine - Bivojit Samanta & Team
 BBD Budget planning and demad flex - Akhil B , Ram Shankar & Team",Cut shrinkage and losses while keeping store hygiene sharp and audit-ready through peak volume during BBD,120000,0,"Shwetha Kajakar
 Bivojit
-Ramshankar & Akhil",,,,,,
+Ramshankar & Akhil",,"The award recognizes Darkstore Live Monitoring & Projects, Losses & Store Hygiene, and BBD Budget Planning & Demand Flex team for cutting shrinkage and keeping store hygiene sharp and audit-ready through peak BBD volume.",Kalpeesh / Amit Paul
 ,,,3,Team,DS,Exemplery Performance in Supply Chain Scaleup & Expansion,3,Kalpeesh / Ankit,"Manpower Planning & Cost-  Nidhi Rasikbhar & Team
 Instore Support & Expansion- Karthikeyan & Team 
 Franchise Ops Expansion - Ashutosh & Team","Aligned manpower readiness, instore expansion support, and franchise operations as one seamless force to launch and scale fast.",120000,0,"Nidhi
 Karthikeyan
-Asuthosh ",,,,,,
+Asuthosh ",,"The award recognizes Manpower Planning & Cost, Instore Support & Expansion, and Franchise Ops Expansion teams for aligning talent readiness, store rollouts, and franchise expansion as one team to launch and scale fast throughout the year.",Kalpeesh / Amit Paul
 ,,,3,Team,DS,Exemplery Performance in Reliability,12:00 AM,Kalpeesh / Ankit,"CX & Reliability - Shara Damania & Team
 Serviciblity & Supply BBD Ramp up - Parth Malik & Team
 Rider Ops - Gaddam Govardhan & Team","Worked as one high-trust unit across customer planning, supply ramp-up & readiness, and end to end rider operations to spot bottlenecks early and delivered consistent reliability throughout BBD.",120000,0,"Sharan Damania
 Parth 
-Govardhan ",,,,,,
+Govardhan ",,"The award recognizes CX & Reliability, Serviceability & Supply BBD Ramp-up, and Rider Ops for working as one high-trust unit across customer planning and deliver consistent BBD support.",Kalpeesh / Amit Paul
 ,,,3,Team,DS,Exemplery Performance in Customer Experience,2,Kalpeesh / Ankit,"Inbound & Reverse - Gaurav Huria & Team
 Mnow & Omni BIZ - Krishna R & Team","Connected inbound readiness, reverse handling, and Mnow/Omni BIZ execution as one unit so customers felt effortless service from order to return.",80000,0,"Gourav 
-Krishna ",,,,,,
-,,,10,,,MC Engagement 1,,Zuhair Abbas,,,,,,,,,,,
-,,,8,Team,DS / SH,Loss Champion E2E - Winners & Runners,12,Indranil / Sourojit,"East
-SH : Kolkata
+Krishna ",,"The award recognizes Inbound & Reverse and MNow & Omni BIZ for connecting inbound readiness, reverse handling, and execution to keep the customer journey smooth from order to return.",Kalpeesh / Amit Paul
+,,,10,,,MC Engagement 1,,Zuhair Abbas,,,,,,,,
+,,,8,Team,DS / SH,Loss Champion E2E - Winners ,12,Indranil / Sourojit,"East
+SH : SH Kolkata Diamond & Uluberia
 DS : 1. Barasat Kazipara, Kolkata
        2. Ravi Talkis Brahmeswarpatna, Bhubaneswar
 South
-SH : Anjaneya
+SH : SH Anjaneya
 DS : 1. Governorpet , Vijayawada
        2. Madhapur , Hyderabad
 North
-SH : DIC
+SH : SH DIC
 DS : 1. DABRI, Delhi
        2. Delhi Rani Bagh, Delhi
 West
-SH : Saidham
+SH : SH Saidham
 DS : 1. Sukhlia, Indore
-       2. Harsool, Sambhajinagar"," FKM - Top 2 stores per zone with the least Stock variance + MTTL+DNE Loss+ POD Vs GRN, SH - Team Winner - Best City/Cluster",0,300000,,,,,,,
+       2. Harsool, Sambhajinagar"," FKM - Top 2 stores per zone with the least Stock variance + MTTL+DNE Loss+ POD Vs GRN, SH - Team Winner - Best City/Cluster",0,300000,,,"The Loss Champion E2E award recognizes top DS per zone with least Stock Variance, MTTL & DNE Loss and the top SH city teams for end-to-end loss control.",Manjeet / Sourojit
 ,,,4,Team,DS,Customer Experience Champion - Winners & Runners,8,Indranil / Sourojit,"East 
 1. Jalpaiguri Market , Jalpaiguri - Winner
 2. Kailashpur , Guwahati - Runner Up
@@ -99,123 +99,133 @@ North
 2. Shahganj , Agra - Runner Up
 West
 1. Katargram , Surat -Winner
-2. Swastik City , Ahmedabad - Runner Up",Best customer experience with least complaints.,0,300000,Cheque leaf ,,,,,,
-,,,3,Team,SH,"Metrics: Losses, Cost, Reliability & People.",4,Indranil / Sourojit,"Saidham HL
-Lucknow 
-Bhubaneshwar
-Varanasi GSH ","They managed it all—losses, cost, reliability, and people.""",80000,0,,,,,,,
-,,,3,Team,SH,Synergy Champion,5,Indranil / Sourojit,"1. Patna SH
-2. Saidham SH
-3. Ahmedabad SH
-4. Jaipur SH
-5. Vizag SH + Vijayawada SH","Next up is the Synergy Award—recognizing the ultimate collaborators. We’re honoring those who crossed departmental lines, shared knowledge generously, and turned complex challenges into shared victories. When these folks team up, magic happens.",,,,,,,,,
+2. Swastik City , Ahmedabad - Runner Up",Best customer experience with least complaints.,0,300000,Cheque leaf ,,The award recognizes the top two stores per zone with the lowest customer complaint rate across the entire BBD event.,Manjeet / Sourojit
+,,,3,Team,SH,BBD Maximizer — Change Cataylst ,4,Indranil / Sourojit,"SH Saidham
+SH Lucknow 
+SH Bhubaneshwar
+SH Varanasi  ","They managed it all—losses, cost, reliability, and people.""",80000,0,,,"The Change Cataylst award recognizes SH teams that managed losses, cost, reliability, and manpower issues end to end while driving the changes during BBD.",Manjeet / Sourojit
+,,,3,Team,SH,Synergy Champion,5,Indranil / Sourojit,"1. SH Patna 
+2. SH Saidham
+3. SH Ahmedabad
+4. SH Jaipur
+5. SH Vizag + Vijayawada ","Next up is the Synergy Award—recognizing the ultimate collaborators. We’re honoring those who crossed departmental lines, shared knowledge generously, and turned complex challenges into shared victories. When these folks team up, magic happens.",,,,,"The Synergy Champion award is all about recognizing the SH teams that cross functional lines, shared knowledge openly, and turned complex BBD challenges into shared wins.",Manjeet / Sourojit
 ,,,3,Team,DS,"Titans, Challengers, Accelerators D0 & D1 - Runners",3,Indranil / Sourojit,"Titans: Runner-up Kolkata
 Challengers: Runner-up Lucknow
-Accelerators: Runner-up Ahmedabad","Calculated across all metrics, including midnight orders, for the first two days of BBD.",0,360000,City Heads and Participants of that zone to please come and collect the award,,,,,,
+Accelerators: Runner-up Ahmedabad","Calculated across all metrics, including midnight orders, for the first two days of BBD.",0,360000,City Heads and Participants of that zone to please come and collect the award,,"The Titans, Challengers, Accelerators are our city awards which is calculated across all BBD metrics—including midnight orders—during the first two days that is Day 0 and Day 1 of BBD.",Manjeet / Sourojit
 ,,,3,Team,DS,"Titans, Challengers, Accelerators Overall - Runners",3,Indranil / Sourojit,"Titans: Runner-up Bengaluru
 Challengers: Runner-up Patna
-Accelerators: Runner-up Guwahati","Calculated across all metrics, including midnight orders, for the first two days of BBD.",0,850000,City Heads and Participants of that zone to please come and collect the award,,,,,,
-5:35 PM,5:45 PM,10,,,,Filler Act 3 - Illusion Act,,,,,,,,,,,,,
-5:45 PM,6:10 PM,25,,16,,Awards Part 3,,,,,,,,,,,,,
-,,,2,Team,Support,Horizon Hunters - Supply Planning,1,SK / Prabhakar Kolla,Vikas & Team,"Seamless, end-to-end support that powered every BBD milestone and kept the frontlines running smoothly.",40000,0,Vikas,Team 1,,,,,
-,,,,Team,Support,Quantum Creators - Design,1,,"Priyesh, Prakash & Team",,40000,0,Priyesh & Prakash,,,,,,
-,,,,Team,Support,Galaxy Hoppers - Line Haul,1,,Indranil D & Team,,40000,0,Indranil D,Team 2,,,,,
-,,,,Team,Support,The Mission Launchers - Projects,1,,John James & Team,,40000,0,John James,,,,,,
-,,,,Team,Support,Nexus Builders -RE,1,,Abhijith Bose & Team,,40000,0,John James,,,,,,
-,,,,Team,Support,Spartan Warriors - APST,1,,Bujangappa & Team,,40000,0,Bujangappa,Team 3,,,,,
-,,,,Team,Support,Infra Expansion - F&I,1,,Prabhakar K & Team,,40000,0,Prabhakar K,,,,,,
-,,,,Team,Support,Digital Defenders - IT Champions,1,,Purnanand & Team,,40000,0,Purnanand,,,,,,
-,,,,Team,Support,Margin Masters - Biz Fin,1,,Pradeep & Team,,40000,0,Pradeep,Team 4,,,,,
-,,,,Team,Support,Excellence Engine - One Capability,1,,SK & Team,,40000,0,SK,,,,,,
-,,,,Team,Support,The Integrity Shield - E&C,1,,Anoop & Team,,40000,0,Anoop,,,,,,
-,,,3,Team,HR,Orbit Breakers - North Zone,1,Renuka / Bapuji,"Sonika , Akrithi & Team","On-time hiring, rapid backfills, and steady team support throughout BBD.",40000,0,"Sonika , Akrithi & Team",Team 1,,,,,
-,,,3,Team,HR,Elite Titans - East Zone,1,Renuka / Bapuji,Sudipta & Team,,40000,0,Sudipta & Team,Team 2,,,,,
-,,,3,Team,HR,Stellar Champions - West Zone,1,Renuka / Bapuji,Manoj S & Team,,40000,0,Manoj S & Team,Team 3,,,,,
-,,,3,Team,HR,The Infinity Crew - South Zone,1,Renuka / Bapuji,"Abhijay, Divya & Team",,40000,0,"Abhijay, Divya & Team",Team 4,,,,,
-,,,2,Team,HR,The Prime Movers - HR Central & VMT,1,Renuka / Bapuji,"Abhilash, Divya, Shaik Aboubakar & Team",,40000,0,Abhilash & Team,Team 5,,,,,
-6:10 PM,6:20 PM,10,,,,Filler Act 4 - kalaripayattu,,,,,,,,,,,,,
-6:20 PM,7:10 PM,50,,25,,Awards Part - 4,,,,,,,,,,,,,
-,,,2,Team,SH,Disruptive Innovator ,1,"Chetan, Sandeep",DIC NL HL ,National Award for the most impactful innovation ,30000,0,,,,,,,
-,,,2,Individual,SH,ScaleX Award,1,"Chetan, Sandeep",Ayush - Binola ,"Key operational metrics and achievements:
+Accelerators: Runner-up Guwahati","Calculated across all metrics, including midnight orders, for the first two days of BBD.",0,850000,City Heads and Participants of that zone to please come and collect the award,,These city awards recognize performance during the BBD event. Zone runners-up are based on all the metrics,Manjeet / Sourojit
+5:35 PM,5:45 PM,10,,,,Filler Act 3 - Illusion Act,,,,,,,,,,
+5:45 PM,6:10 PM,25,,16,,Awards Part 3,,,,,,,,,,
+,,,2,Team,Support,Horizon Hunters - Supply Planning,1,SK / Prabhakar Kolla,Siddharth Jain & Team,"Seamless, end-to-end support that powered every BBD milestone and kept the frontlines running smoothly.",40000,0,Vikas,Team 1,"Now we are moving forward with our support functions. Lets applaud them for the seamless, end-to-end support that powered every BBD milestone and kept the frontlines running smoothly.
+
+
+
+
+
+
+
+
+
+",Prakash / John James
+,,,,Team,Support,Quantum Creators - Design,1,,"Priyesh Jaiswal, Hemanth D.R & Team",,40000,0,Priyesh & Prakash,,,
+,,,,Team,Support,Galaxy Hoppers - Line Haul,1,,Karthik & Team,,40000,0,Indranil D,Team 2,,Prakash / John James
+,,,,Team,Support,The Mission Launchers - Projects,1,,Shrabanti G & Team,,40000,0,John James,,,
+,,,,Team,Support,Nexus Builders -RE,1,,Sandeep Seth & Team,,40000,0,John James,,,
+,,,,Team,Support,Spartan Warriors - APST,1,,Bhujangappa & Team,,40000,0,Bujangappa,Team 3,,SK / Prabhakar Kolla
+,,,,Team,Support,Infra Expansion - F&I,1,,Samar Adhikari & Team,,40000,0,Prabhakar K,,,
+,,,,Team,Support,Digital Defenders - IT Champions,1,,Naveen & Team,,40000,0,Purnanand,,,
+,,,,Team,Support,Margin Masters - Biz Fin,1,,Pradeep Rayaguru & Team,,40000,0,Pradeep,Team 4,,SK / Prabhakar Kolla
+,,,,Team,Support,Excellence Engine - One Capability,1,,& Team,,40000,0,SK,,,
+,,,,Team,Support,The Integrity Shield - E&C,1,,Kaviyarasan Madhu & Team,,40000,0,Anoop,,,
+,,,3,Team,HR,Orbit Breakers - North Zone,1,Renuka / Bapuji,"Sonika , Akrithi & Team","On-time hiring, rapid backfills, and steady team support throughout BBD.",40000,0,"Sonika , Akrithi & Team",Team 1,"Coming up are the next set of awards as we recognize the HR team for driving workforce readiness, backfills, and people support across BBD. Their steady support behind the scenes kept our teams ready and connected every step of the way.",Sandeep / Chetan
+,,,3,Team,HR,Elite Titans - East Zone,1,Renuka / Bapuji,Sudipta & Team,,40000,0,Sudipta & Team,Team 2,,Sandeep / Chetan
+,,,3,Team,HR,Stellar Champions - West Zone,1,Renuka / Bapuji,Manoj S & Team,,40000,0,Manoj S & Team,Team 3,,Sandeep / Chetan
+,,,3,Team,HR,The Infinity Crew - South Zone,1,Renuka / Bapuji,"Abhijay, Divya & Team",,40000,0,"Abhijay, Divya & Team",Team 4,,Sandeep / Chetan
+,,,2,Team,HR,The Prime Movers - HR Central & VMT,1,Renuka / Bapuji,"Abhilash, Divya, Shaik Aboubakar & Team",,40000,0,Abhilash & Team,Team 5,,Sandeep / Chetan
+6:10 PM,6:20 PM,10,,,,Filler Act 4 - kalaripayattu,,,,,,,,,,
+6:20 PM,7:10 PM,50,,25,,Awards Part - 4,,,,,,,,,,
+,,,2,Team,SH,Disruptive Innovator ,1,"Chetan, Sandeep", SH DIC  ,National Award for the most impactful innovation ,30000,0,,,Disruptive Innovator is all about recognizing the most impactful innovation during BBD.,-
+,,,2,Individual,SH,ScaleX Award,1,"Chetan, Sandeep",Ayush Sarin,"Key operational metrics and achievements:
 
   - Scalability: Scaled OPD, Units & Inventory 2X from ~3 Lakh outbound BBD'25 to 6 Lakhs BBD'26
-  - Performance: Improved Fill Rate to 99% while optimizing cost",,,,,,,,,
-,,,2,Individual,SH,Pinnacle of Excellence Award,2,"Chetan, Sandeep","Tanishq Singhal - Sonipat GSH, Ratnesh Shukla - Anjaneya HL","2 GM at Pan India - (Consistently Green in all metrics) nationally based on overall performance.
-Metrics: Losses, Cost, Reliability & People.",50000,0,,,,,,,
+  - Performance: Improved Fill Rate to 99% while optimizing cost",,,,,"The ScaleX award recognizes scaling up of Order Per Day units, and inventory 2X, from ~3L outbound in BBD'25 to 6L in BBD'26. While lifting fill rate to 99% and optimizing cost.",-
+,,,2,Individual,SH,Pinnacle of Excellence Award,2,"Chetan, Sandeep","Tanishq Singhal - SH Sonipat, Ratnesh Shukla - SH Anjaneya ","(Consistently Green in all metrics) nationally based on overall performance.
+Metrics: Losses, Cost, Reliability & People.",50000,0,,,"The Pinnacle of Excellence Award recognizes individual SH leaders whose sites have performed consistently across Losses, Cost, Reliability, and People during the BBD event.",-
 ,,,2,Team,DS,Exemplary Performance - Supply Consistency,1,"Chetan, Sandeep",Delhi,"Carried the Network's Heaviest Load: Powered 21.1% of total Pan-India BBD orders (3.38M) and 19.3% of total Pan-India device traffic (136.17M)
 +
-Achieved the highest serviceability among all high-OPD cities during the first two days of BBD.",150000,0,,,,,,,
-,,,2,Team,DS,Exemplery Resiliance in Ensuring Compliance ,12:00 AM,"Chetan, Sandeep",Mumbai,Highest percentage of valid audit findings moved to Closed with verified CAPA documentation,150000,0,,,,,,,
-,,,2,Team,DS,Exemplery Resilience  Champion - Supply,1,"Chetan, Sandeep",Chennai,1st Pan-India Fleet Utilisation — Only City Above 10 Points (10.05 / 15.00 pts | 74.70% Actual),60000,0,,,,,,,
-,,,2,Team,DS,Regional Marketing Innovation,1,"Chetan, Sandeep",East Zone,"The VIP band launch in Kolkata (Oct 15–16) lifted orders to 1.43L (1.2x over BBD) and boosted new customer acquisition by 184% (34,140 added), while driving 6L+ searches (10% share) and appearing in 25% of orders. Strong organic Instagram UGC (1M+ reel views) and ~150K bands sold at ₹49 MRP helped recover one-third of activation costs despite the ₹1 offer.",20000,,,,,,,,
-,,,2,Team,DS,Claude Canvas Award,1,"Chetan, Sandeep",North Zone,"Using Claude and Gemini, the North Region team built automated AI visibility tools and systemic solutions to eliminate manual blind spots, speed up issue resolution, and standardize daily operations. Their suite of dashboards—spanning serviceability, instore metrics, customer complaints and loss buckets, store checklists, and cluster/city performance—strengthened tracking and execution accountability across ground teams.",20000,,,,,,,,
-,,,10,,,MC Engagement 2,,Zuhair Abbas,,,,,,,Option -1,Option -2,Option -3,Option -4,Option -5
+Achieved the highest serviceability among all high-OPD cities during the first two days of BBD.",150000,0,,,The award is about recognizing the city who has achieved the highest serviceability among high-OPD on the first two days of BBD.,-
+,,,2,Team,DS,Exemplery Resiliance in Ensuring Compliance ,12:00 AM,"Chetan, Sandeep",Mumbai,Highest percentage of valid audit findings moved to Closed with verified CAPA documentation,150000,0,,,The award is about recognizing the city for closing the highest share of valid audit findings with verified CAPA documentation.,-
+,,,2,Team,DS,Exemplery Resilience  Champion - Supply,1,"Chetan, Sandeep",Chennai,1st Pan-India Fleet Utilisation — Only City Above 10 Points (10.05 / 15.00 pts | 74.70% Actual),60000,0,,,The award recognizes the top ranked city which has the best Pan-India in fleet utilisation.,-
+,,,2,Team,DS,Regional Marketing Innovation,1,"Chetan, Sandeep",East Zone,"The VIP band launch in Kolkata (Oct 15–16) lifted orders to 1.43L (1.2x over BBD) and boosted new customer acquisition by 184% (34,140 added), while driving 6L+ searches (10% share) and appearing in 25% of orders. Strong organic Instagram UGC (1M+ reel views) and ~150K bands sold at ₹49 MRP helped recover one-third of activation costs despite the ₹1 offer.",20000,,,,The award recognizes the Zone for going above and beyond with standout regional marketing strategies that fueled overall zone growth.,-
+,,,2,Team,DS,Claude Canvas Award,1,"Chetan, Sandeep",North Zone,"Using Claude and Gemini, the North Region team built automated AI visibility tools and systemic solutions to eliminate manual blind spots, speed up issue resolution, and standardize daily operations. Their suite of dashboards—spanning serviceability, instore metrics, customer complaints and loss buckets, store checklists, and cluster/city performance—strengthened tracking and execution accountability across ground teams.",20000,,,,"Claude Canvas Award recognizes the Zone for going above and beyond to integrate AI into its metrics and operations, turning raw data into clear visibility and faster execution.",-
+,,,10,,,MC Engagement 2,,Zuhair Abbas,,,,,,,,
 ,,,5,Individual,DS,Rider Awards,5,"Hemanth, Renuka, Sangeet","Puneeth G, Bengaluru(South)
 Kamanaboina Asirvadam, Bengaluru(South)
 Thakarda Dhaval, Vadodara(West)
 Gurpreet Singh, Tricity(North)
-Biswajit Behera, Puri(East)","Pan India top 5 Riders ; Criteria - Orders, Peak hour login (Min 6 hrs login/day), Midnight orders, 0 customer complaints & 0 Rejections during BBD",0,0,,,,,,,
+Biswajit Behera, Puri(East)","Pan India top 5 Riders ; Criteria - Orders, Peak hour login (Min 6 hrs login/day), Midnight orders, 0 customer complaints & 0 Rejections during BBD",0,0,,,"Recognizing the top five riders Pan-India based on orders, peak-hour login, midnight orders, zero customer complaints, and zero rejections during BBD.",-
 ,,,3,Team,DS,"Titans, Challengers, Accelerators D0 & D1 - Winners",3,"Hemanth, Renuka ,Vikas , Amit Sood","Titans: Winner Bengaluru
 Challengers: Winner Hyderabad
-Accelerators: Winner Pune","Calculated across all metrics, including midnight orders, for the first two days of BBD.",0,540000,City Heads and Participants of that zone to please come and collect the award,,,,,,
-,,,4,Team,SH,Best SH,3,"Hemanth, Renuka ,Vikas , Amit Sood","Category A - Anjaneya HL 
-Category B- Ballagarh GSH
-Category C- Jaipur GSH","A-category: ₹1,00,000 | B-category: ₹75,000 | C-category: ₹50,000 (Consistently Green in all metrics) nationally based on overall performance.
-Metrics: Losses, Cost, Reliability & People.",225000,0,,,,,,,
-,,,3,Team,DS,Accelerators Overall Winner,1,"Hemanth, Renuka ,Vikas , Amit Sood",Accelerators: Winner Pune,Calculated across all 11 days of BBD.,0,200000,City Heads and Participants of that zone to please come and collect the award,,,,,,
-,,,3,Team,DS,Challengers Overall Winner,1,"Hemanth, Renuka ,Vikas , Amit Sood",Challengers: Winner Hyderabad,Calculated across all 11 days of BBD.,0,300000,City Heads and Participants of that zone to please come and collect the award,,,,,,
-,,,3,Team,DS,Titans Overall Winner,1,"Hemanth, Renuka ,Vikas , Amit Sood",Titans: Winner Kolkata,Calculated across all 11 days of BBD.,0,750000,City Heads and Participants of that zone to please come and collect the award,,,,,,
-,,,3,Team,DS / SH,Best Zone - DS & SH,2,"Hemanth, Renuka ,Vikas , Amit Sood",Minutes Best Zone : East ; SH Best Zone : North,"FKM - 1. Highest aggregate score, averaged per store, across all zones for entire BBD duration 
+Accelerators: Winner Pune","Calculated across all metrics, including midnight orders, for the first two days of BBD.",0,540000,City Heads and Participants of that zone to please come and collect the award,,This award is for the best cities which is calculated across all BBD metrics during the first two days that is Day 0 and Day 1 of BBD.,-
+,,,4,Team,SH,Best SH,3,"Hemanth, Renuka ,Vikas , Amit Sood","Category A - SH Anjaneya  
+Category B- SH Ballabhgarh
+Category C- SH Jaipur ","(Consistently Green in all metrics) nationally based on overall performance.
+Metrics: Losses, Cost, Reliability & People.",225000,0,,,"Identifying top 3 SH sites who have performed well across Losses, Cost, Reliability, and People.",-
+,,,3,Team,DS,Accelerators Overall Winner,1,"Hemanth, Renuka ,Vikas , Amit Sood",Accelerators: Winner Pune,Calculated across all 11 days of BBD.,0,200000,City Heads and Participants of that zone to please come and collect the award,Team 1 ,Recognizes the best city in Accelerators overall who scored the highest in all the metrics across all 11 days of BBD.,-
+,,,3,Team,DS,Challengers Overall Winner,1,"Hemanth, Renuka ,Vikas , Amit Sood",Challengers: Winner Hyderabad,Calculated across all 11 days of BBD.,0,300000,City Heads and Participants of that zone to please come and collect the award,Team 2,Recognizes the best city in Challengers overall who scored the highest in all the metrics across all 11 days of BBD.,-
+,,,3,Team,DS,Titans Overall Winner,1,"Hemanth, Renuka ,Vikas , Amit Sood",Titans: Winner Kolkata,Calculated across all 11 days of BBD.,0,750000,City Heads and Participants of that zone to please come and collect the award,Team 3,Recognizes the best city in Titans overall who scored the highest in all the metrics across all 11 days of BBD.,-
+,,,3,Team,DS / SH,Best Zone - DS & SH,2,"Hemanth, Renuka ,Vikas , Amit Sood",DS Best Zone : East ; SH Best Zone : Manjit Singh Rangi & Team,"FKM - 1. Highest aggregate score, averaged per store, across all zones for entire BBD duration 
 2.Same scoring & criteria as store-level rankings
 3. Store scores are aggregated to zone level
 4. Zone with the highest average score per store wins
- GSH - 1 winner Pan India out of 4 Zones",350000,750000,,,,,,,
-7:10 PM,7:20 PM,10,,,,Filler Act 5 - Liquid Drumming,,"Hemanth, Renuka ,Vikas , Amit Sood, Bapuji, SK, Indranil, Chetan, Sandeep, Sangeet",,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-Asset,Team Awards,Individual Awards,Total Awards,,,,,,,,,,,,,,,,
-SH,27,3,30,,,,,,,,,,,,,,,,
-FKM,75,5,80,,,,,,,,,,,,,,,,
-FKM / SH,2,0,2,,,,,,,,,,,,,,,,
-Support,11,0,11,,,,,,,,,,,,,,,,
-HR,5,0,5,,,,,,,,,,,,,,,,
-Grand Total,120,8,128,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-Filler Act,Start Time,End Time,Duration (Mins),,,,,,,,,,,,,,,,
-Filler Act 1 - VR - Inaugration,3:35 PM,3:45 PM,10,,,,,,,,,,,,,,,,
-Filler Act 2 - Colors of India,4:35 PM,4:50 PM,15,,,,,,,,,,,,,,,,
-Filler Act 3 - Illusion Act,5:35 PM,5:45 PM,10,,,,,,,,,,,,,,,,
-Filler Act 4 - kalaripayattu,6:10 PM,6:20 PM,10,,,,,,,,,,,,,,,,
-Filler Act 5 - Liquid Drumming,7:10 PM,7:20 PM,10,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,
-Awards,4:00 PM,7:20 PM,3.33 hrs,,,,,,,,,,,,,,,,
+ GSH - 1 winner Pan India out of 4 Zones",350000,750000,,,The award recognizes the best zones performed during the BBD period,-
+7:10 PM,7:20 PM,10,,,,Filler Act 5 - Liquid Drumming,,"Hemanth, Renuka ,Vikas , Amit Sood, Bapuji, SK, Indranil, Chetan, Sandeep, Sangeet",,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+Asset,Team Awards,Individual Awards,Total Awards,,,,,,,,,,,,,
+SH,27,3,30,,,,,,,,,,,,,
+FKM,75,5,80,,,,,,,,,,,,,
+FKM / SH,2,0,2,,,,,,,,,,,,,
+Support,11,0,11,,,,,,,,,,,,,
+HR,5,0,5,,,,,,,,,,,,,
+Grand Total,120,8,128,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+Filler Act,Start Time,End Time,Duration (Mins),,,,,,,,,,,,,
+Filler Act 1 - VR - Inaugration,3:35 PM,3:45 PM,10,,,,,,,,,,,,,
+Filler Act 2 - Colors of India,4:35 PM,4:50 PM,15,,,,,,,,,,,,,
+Filler Act 3 - Illusion Act,5:35 PM,5:45 PM,10,,,,,,,,,,,,,
+Filler Act 4 - kalaripayattu,6:10 PM,6:20 PM,10,,,,,,,,,,,,,
+Filler Act 5 - Liquid Drumming,7:10 PM,7:20 PM,10,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+Awards,4:00 PM,7:20 PM,3.33 hrs,,,,,,,,,,,,,
