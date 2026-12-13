@@ -1,5 +1,5 @@
 ,,,,,,,,,,,,,,,,
-,,320,,,,,131,,,,2425000,5850000,,,,
+,,320,,,,,132,,,,2465000,5850000,,,,
 Start Time,End Time,Duration,Sec Time,Award Type,Asset,Agenda,No of Awards,Presenter,Winners,Remarks,EGV Cost ,PRPO,Remarks,,Citation,Alternate Presenter
 2:00 PM,3:00 PM,60,,-,,Registration Starts,,,,,,,,,,
 3:00 PM,3:30 PM,30,,-,,HiTea,,,,,,,,,,
@@ -47,7 +47,10 @@ Start Time,End Time,Duration,Sec Time,Award Type,Asset,Agenda,No of Awards,Prese
 ,,,3,Team,SH,BBD Maximizer,1,Sangeet / Pradeep Rayaguru,1. Cost -Ravinder Beniwal & Team,High performers with maximum impact on BBD delivery.,20000,0,Ravinder Beniwal & Team,Team 1,"Recognizes high-impact SH performers who drove manpower scaleup as well as dehiring planning. Productivity improvements and aiming for cost reduction because ""every paisa matters"".",Sangeet / Sourojit
 ,,,3,Team,SH,BBD Maximizer,1,Sangeet / Pradeep Rayaguru,"2. Infra & Cold - Rashmi Saxena , Anil Ala & Team",High performers with maximum impact on BBD delivery.,20000,0,"Rashmi Saxena , Anil Ala & Team",Team 2,"The award recognizes for resolving Kolkata & Delhi CS infra/vehicle challenges during BBD and Durga Puja, running seamless central night-shift operations, cutting overall losses and delivering smooth Go-Lives for new XDs and SHs.",Sangeet / Sourojit
 ,,,3,Team,SH,BBD Maximizer,1,Sangeet / Pradeep Rayaguru,3. Reliability + MNow - Harsh Ranjan Gupta & Team,High performers with maximum impact on BBD delivery.,20000,0,Harsh Ranjan Gupta & Team,Team 3,"For crushing BBD -26 end-to-end—processing a 46L peak outbound load at a 97% fill rate with just 0.8% operations breach, while holding inbound truck and putaway pendency to 0.8% with ~8-hr wait times",Sangeet / Sourojit
-,,,3,Team,SH,BBD Maximizer,1,Sangeet / Pradeep Rayaguru,4. Losses - Soumyadeep Dhar & Team,High performers with maximum impact on BBD delivery.,20000,0,Soumyadeep Dhar & Team,Team 4,"Recognizes high-impact SH performers for delivering an exceptional 0.78% overall GMV loss, generating 42 bps in margin savings by cutting IWIT losses to 0.33%, containing Damages at 0.45%, and achieving -0.09% shrinkage through disciplined stock reconciliation",Sangeet / Sourojit
+,,,3,Team,SH,BBD Maximizer,1,Sangeet / Pradeep Rayaguru,4. Losses - Soumyadeep Dhar & Team,High performers with maximum impact on BBD delivery.,20000,0,Soumyadeep Dhar & Team,Team 4,"The Central Loss Team beat its 1.20% GMV loss ceiling by 35%, finishing at 0.78% and delivering 42 bps in direct margin savings:
+IWIT: 0.33% vs. 0.45% target (27% reduction)
+Damages: 0.45% vs. 0.55% target (18% reduction)
+Shrinkage: -0.09% vs. 0.15% allowance (+24 bps swing via strong cycle-count discipline)",Sangeet / Sourojit
 ,,,3,Team,SH,Cost Champion ,3,Sangeet / Pradeep Rayaguru,"Category A - SH Kolkata Diamond
 Category B- SH Sonipat 
 Category C- SH Coimbatore ",Best cost management during BBD - End to End,100000,0,,,The Cost Champion award recognizes 3 top sites in SH for exemplary end-to-end cost management throughout BBD.,Sangeet / Sourojit
@@ -114,10 +117,10 @@ Challengers: Runner-up Lucknow
 Accelerators: Runner-up Ahmedabad","Calculated across all metrics, including midnight orders, for the first two days of BBD.",0,360000,City Heads and Participants of that zone to please come and collect the award,,"The Titans, Challengers, Accelerators are our city awards which is calculated across all BBD metrics—including midnight orders—during the first two days that is Day 0 and Day 1 of BBD.",Manjeet / Sourojit
 ,,,3,Team,DS,"Titans, Challengers, Accelerators Overall - Runners",3,Indranil / Sourojit,"Titans: Runner-up Bengaluru
 Challengers: Runner-up Patna
-Accelerators: Runner-up Guwahati","Calculated across all metrics, including midnight orders, for the first two days of BBD.",0,850000,City Heads and Participants of that zone to please come and collect the award,,These city awards recognize performance during the BBD event. Zone runners-up are based on all the metrics,Manjeet / Sourojit
+Accelerators: Runner-up Guwahati","Calculated across all metrics, including midnight orders, for the first two days of BBD.",0,850000,City Heads and Participants of that zone to please come and collect the award,,These city awards recognize performance during the BBD event. ,Manjeet / Sourojit
 5:35 PM,5:45 PM,10,,,,Filler Act 3 - Illusion Act,,,,,,,,,,
-5:45 PM,6:10 PM,25,,16,,Awards Part 3,,,,,,,,,,
-,,,2,Team,Support,Horizon Hunters - Supply Planning,1,SK / Prabhakar Kolla,Siddharth Jain & Team,"Seamless, end-to-end support that powered every BBD milestone and kept the frontlines running smoothly.",40000,0,Vikas,Team 1,"Now we are moving forward with our support functions. Lets applaud them for the seamless, end-to-end support that powered every BBD milestone and kept the frontlines running smoothly.
+5:45 PM,6:10 PM,25,,17,,Awards Part 3,,,,,,,,,,
+,,,3,Team,Support,Horizon Hunters - Supply Planning,1,SK / Prabhakar Kolla,Siddharth Jain & Team,"Seamless, end-to-end support that powered every BBD milestone and kept the frontlines running smoothly.",40000,0,Vikas,Team 1,"Now we are moving forward with our support functions. Lets applaud them for the seamless, end-to-end support that powered every BBD milestone and kept the frontlines running smoothly.
 
 
 
@@ -129,13 +132,14 @@ Accelerators: Runner-up Guwahati","Calculated across all metrics, including midn
 
 ",Prakash / John James
 ,,,,Team,Support,Quantum Creators - Design,1,,"Priyesh Jaiswal, Hemanth D.R & Team",,40000,0,Priyesh & Prakash,,,
-,,,,Team,Support,Galaxy Hoppers - Line Haul,1,,Karthik & Team,,40000,0,Indranil D,Team 2,,Prakash / John James
+,,,,Team,Support,Built to Elevate - Product,1,,Ayush Chandak & Team,,40000,0,,,,
+,,,3,Team,Support,Galaxy Hoppers - Line Haul,1,SK / Prabhakar Kolla,Karthik & Team,,40000,0,Indranil D,Team 2,,Prakash / John James
 ,,,,Team,Support,The Mission Launchers - Projects,1,,Shrabanti G & Team,,40000,0,John James,,,
 ,,,,Team,Support,Nexus Builders -RE,1,,Sandeep Seth & Team,,40000,0,John James,,,
-,,,,Team,Support,Spartan Warriors - APST,1,,Bhujangappa & Team,,40000,0,Bujangappa,Team 3,,SK / Prabhakar Kolla
+,,,3,Team,Support,Spartan Warriors - APST,1,SK / Prabhakar Kolla,Bhujangappa & Team,,40000,0,Bujangappa,Team 3,,SK / Prabhakar Kolla
 ,,,,Team,Support,Infra Expansion - F&I,1,,Samar Adhikari & Team,,40000,0,Prabhakar K,,,
 ,,,,Team,Support,Digital Defenders - IT Champions,1,,Naveen & Team,,40000,0,Purnanand,,,
-,,,,Team,Support,Margin Masters - Biz Fin,1,,Pradeep Rayaguru & Team,,40000,0,Pradeep,Team 4,,SK / Prabhakar Kolla
+,,,3,Team,Support,Margin Masters - Biz Fin,1,SK / Prabhakar Kolla,Pradeep Rayaguru & Team,,40000,0,Pradeep,Team 4,,SK / Prabhakar Kolla
 ,,,,Team,Support,Excellence Engine - One Capability,1,,& Team,,40000,0,SK,,,
 ,,,,Team,Support,The Integrity Shield - E&C,1,,Kaviyarasan Madhu & Team,,40000,0,Anoop,,,
 ,,,3,Team,HR,Orbit Breakers - North Zone,1,Renuka / Bapuji,"Sonika , Akrithi & Team","On-time hiring, rapid backfills, and steady team support throughout BBD.",40000,0,"Sonika , Akrithi & Team",Team 1,"Coming up are the next set of awards as we recognize the HR team for driving workforce readiness, backfills, and people support across BBD. Their steady support behind the scenes kept our teams ready and connected every step of the way.",Sandeep / Chetan
@@ -152,10 +156,10 @@ Accelerators: Runner-up Guwahati","Calculated across all metrics, including midn
   - Performance: Improved Fill Rate to 99% while optimizing cost",,,,,"The ScaleX award recognizes scaling up of Order Per Day units, and inventory 2X, from ~3L outbound in BBD'25 to 6L in BBD'26. While lifting fill rate to 99% and optimizing cost.",-
 ,,,2,Individual,SH,Pinnacle of Excellence Award,2,"Chetan, Sandeep","Tanishq Singhal - SH Sonipat, Ratnesh Shukla - SH Anjaneya ","(Consistently Green in all metrics) nationally based on overall performance.
 Metrics: Losses, Cost, Reliability & People.",50000,0,,,"The Pinnacle of Excellence Award recognizes individual SH leaders whose sites have performed consistently across Losses, Cost, Reliability, and People during the BBD event.",-
-,,,2,Team,DS,Exemplary Performance - Supply Consistency,1,"Chetan, Sandeep",Delhi,"Carried the Network's Heaviest Load: Powered 21.1% of total Pan-India BBD orders (3.38M) and 19.3% of total Pan-India device traffic (136.17M)
+,,,2,Team,DS,Exemplary Performance - Supply Consistency,12:00 AM,"Chetan, Sandeep",Delhi,"Carried the Network's Heaviest Load: Powered 21.1% of total Pan-India BBD orders (3.38M) and 19.3% of total Pan-India device traffic (136.17M)
 +
 Achieved the highest serviceability among all high-OPD cities during the first two days of BBD.",150000,0,,,The award is about recognizing the city who has achieved the highest serviceability among high-OPD on the first two days of BBD.,-
-,,,2,Team,DS,Exemplery Resiliance in Ensuring Compliance ,12:00 AM,"Chetan, Sandeep",Mumbai,Highest percentage of valid audit findings moved to Closed with verified CAPA documentation,150000,0,,,The award is about recognizing the city for closing the highest share of valid audit findings with verified CAPA documentation.,-
+,,,2,Team,DS,Exemplery Resiliance in Ensuring Compliance ,1,"Chetan, Sandeep",Mumbai,Highest percentage of valid audit findings moved to Closed with verified CAPA documentation,150000,0,,,The award is about recognizing the city for closing the highest share of valid audit findings with verified CAPA documentation.,-
 ,,,2,Team,DS,Exemplery Resilience  Champion - Supply,1,"Chetan, Sandeep",Chennai,1st Pan-India Fleet Utilisation — Only City Above 10 Points (10.05 / 15.00 pts | 74.70% Actual),60000,0,,,The award recognizes the top ranked city which has the best Pan-India in fleet utilisation.,-
 ,,,2,Team,DS,Regional Marketing Innovation,1,"Chetan, Sandeep",East Zone,"The VIP band launch in Kolkata (Oct 15–16) lifted orders to 1.43L (1.2x over BBD) and boosted new customer acquisition by 184% (34,140 added), while driving 6L+ searches (10% share) and appearing in 25% of orders. Strong organic Instagram UGC (1M+ reel views) and ~150K bands sold at ₹49 MRP helped recover one-third of activation costs despite the ₹1 offer.",20000,,,,The award recognizes the Zone for going above and beyond with standout regional marketing strategies that fueled overall zone growth.,-
 ,,,2,Team,DS,Claude Canvas Award,1,"Chetan, Sandeep",North Zone,"Using Claude and Gemini, the North Region team built automated AI visibility tools and systemic solutions to eliminate manual blind spots, speed up issue resolution, and standardize daily operations. Their suite of dashboards—spanning serviceability, instore metrics, customer complaints and loss buckets, store checklists, and cluster/city performance—strengthened tracking and execution accountability across ground teams.",20000,,,,"Claude Canvas Award recognizes the Zone for going above and beyond to integrate AI into its metrics and operations, turning raw data into clear visibility and faster execution.",-
